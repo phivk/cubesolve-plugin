@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cubesolve": {
+      "type": "http",
+      "url": "https://www.cubesolve.xyz/mcp"
+    }
+  }
+}
