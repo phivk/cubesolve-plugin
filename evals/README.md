@@ -3,10 +3,10 @@
 A small regression check for the skill, run with [`claude plugin eval`](https://code.claude.com/docs/en/plugin-evals). Run it from the plugin root after changing the skill:
 
 ```sh
-claude plugin eval . --ablation none --model claude-sonnet-5-5 --threshold 0.8 --scaffold
+evals/run.sh
 ```
 
-`--scaffold` lets the `photos` case run `copy-photos.sh`, which copies its photos into the run's working directory; without it that case fails.
+It runs `claude plugin eval . --ablation none --model claude-sonnet-5-5 --threshold 0.8 --scaffold --trust-plugin` from the plugin root, and passes any extra arguments on (`evals/run.sh --case photos --runs 1 --keep-temp`). `--scaffold` lets the `photos` case run `copy-photos.sh`, which copies its photos into the run's working directory; `--trust-plugin` skips the trust prompt, so an agent or CI can run it.
 
 Each case is one message, and `solve_3x3` is mocked (`mocks/cubesolve/solve_3x3.md`), so no request reaches the server. The mock's `expect:` holds the exact colors of one scramble, so a run that sends any other color is aborted with score 0.
 

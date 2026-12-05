@@ -61,9 +61,11 @@ Each color appears exactly 9 times in all.
 
 ## 4. Confirm before solving
 
-Always show what you read before calling the tool, as six small grids labeled by center color, the white and yellow ones also by the center on top, for example:
+Always show what you read before calling the tool, as six small grids labeled by center color, the white and yellow ones also by the center on top, under the letter key if you haven't given it yet, for example:
 
 ```
+W white, Y yellow, G green, B blue, R red, O orange
+
 Green    Red      Blue     Orange
 G G Y    R R R    B B B    O O O
 G G Y    R R R    B B B    O O O
