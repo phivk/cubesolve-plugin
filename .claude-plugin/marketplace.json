@@ -1,0 +1,10 @@
+{
+  "name": "cubesolve",
+  "owner": { "name": "Philo van Kemenade", "url": "https://www.cubesolve.xyz" },
+  "metadata": {
+    "description": "The cubesolve plugin: solve your real, scrambled 3×3 puzzle from a chat."
+  },
+  "plugins": [
+    { "name": "cubesolve", "source": "./" }
+  ]
+}

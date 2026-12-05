@@ -13,6 +13,13 @@ Only the 3×3 for now. For a 2×2, 4×4, 5×5, Pyraminx, Skewb, Square-1 and mor
 
 In Claude, add the plugin (or upload this folder as a zip), then connect its **cubesolve** connector when asked: no sign-in is needed. Then say something like "my cube is scrambled, can you help me solve it?".
 
+In Claude Code, add this repo as a marketplace and install the plugin from it:
+
+```
+/plugin marketplace add phivk/cubesolve-plugin
+/plugin install cubesolve@cubesolve
+```
+
 ## Privacy: what is sent and kept
 
 - **Sent**: when Claude calls the tool, only the colors of the 54 stickers (as letters such as `W` and `G`) go to `https://www.cubesolve.xyz/mcp`. Your photos and your messages are not sent to it; Claude reads the photos in your chat and sends the colors.
