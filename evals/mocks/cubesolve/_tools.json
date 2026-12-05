@@ -1,0 +1,54 @@
+{
+  "tools": [
+    {
+      "name": "solve_3x3",
+      "title": "Solve a 3×3 puzzle",
+      "description": "Solves a real, scrambled 3×3 puzzle (the classic six-color cube) from the colors of its 54 stickers, and returns the moves plus two links into the app at cubesolve.xyz: one opening the state in its 3D Solve view, one opening a beginner’s method guided solve of it. If the state is impossible or incomplete, it says what is wrong and which stickers to check instead. Only for the 3×3: no other puzzle. Give each face as 9 color letters: W white, Y yellow, G green, B blue, R red, O orange, and ? for a sticker not known. Read each face row by row from its top-left sticker, holding the puzzle still in one grip (white center on top and green center facing you is usual, but any grip works as long as it does not change between faces): top: Look down at the top face with the front face toward you (at the bottom of your view). front: Look straight at the front face, top face up. right: Turn the puzzle a quarter to the left so the right face points at you, top face still up. back: Turn the puzzle half a turn so the back face points at you, top face still up. left: Turn the puzzle a quarter to the right so the left face points at you, top face still up. bottom: Tip the puzzle away from you (the top goes back) so the bottom face points at you, with the front face at the top of your view. The moves returned are for the puzzle held in that same grip. Confirm the colors with the person before calling.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "top": {
+            "type": "string",
+            "description": "The top face's 9 stickers, row by row from the top left: letters W Y G B R O, or ? where unknown. Look down at the top face with the front face toward you (at the bottom of your view)."
+          },
+          "front": {
+            "type": "string",
+            "description": "The front face's 9 stickers, row by row from the top left: letters W Y G B R O, or ? where unknown. Look straight at the front face, top face up."
+          },
+          "right": {
+            "type": "string",
+            "description": "The right face's 9 stickers, row by row from the top left: letters W Y G B R O, or ? where unknown. Turn the puzzle a quarter to the left so the right face points at you, top face still up."
+          },
+          "back": {
+            "type": "string",
+            "description": "The back face's 9 stickers, row by row from the top left: letters W Y G B R O, or ? where unknown. Turn the puzzle half a turn so the back face points at you, top face still up."
+          },
+          "left": {
+            "type": "string",
+            "description": "The left face's 9 stickers, row by row from the top left: letters W Y G B R O, or ? where unknown. Turn the puzzle a quarter to the right so the left face points at you, top face still up."
+          },
+          "bottom": {
+            "type": "string",
+            "description": "The bottom face's 9 stickers, row by row from the top left: letters W Y G B R O, or ? where unknown. Tip the puzzle away from you (the top goes back) so the bottom face points at you, with the front face at the top of your view."
+          }
+        },
+        "required": [
+          "top",
+          "front",
+          "right",
+          "back",
+          "left",
+          "bottom"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Solve a 3×3 puzzle",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
