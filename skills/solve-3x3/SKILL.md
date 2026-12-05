@@ -17,7 +17,7 @@ Assume they have never solved one and have the scrambled puzzle in their hand. W
 - Name every side by its center color, never as top, bottom, left, right, front or back.
 - Say where a side should be by what they can check: which center faces them, and which center points up.
 
-Whatever you read, the whole puzzle may turn between photos, but no layer may turn.
+Tell them, with the grip: between photos they turn the whole puzzle, never one of its layers.
 
 ## 2. Guide them one side at a time
 
@@ -33,8 +33,10 @@ Then the six sides, in this order. Each step says which center faces them and wh
 2. **Red**: turn the side on their right to face them. Red faces them, white at the top.
 3. **Blue**: again, the side on their right. Blue faces them, white at the top.
 4. **Orange**: once more, the side on their right. Orange faces them, white at the top.
-5. **White**: turn back to green facing them, then tip the puzzle toward them so white faces them. Blue at the top of the photo.
-6. **Yellow**: keep tipping the same way, two more quarters, until yellow faces them. Green at the top of the photo.
+5. **White**: turn back to green facing them, then tip the puzzle toward them so white faces them. The blue side is now on top of the puzzle: hold the phone so the edge next to blue is at the top of the photo.
+6. **Yellow**: keep tipping the same way, two more quarter turns (blue faces them after the first), until yellow faces them. The green side is now on top: the edge next to green at the top of the photo.
+
+Steps 5 and 6 are where photos come out turned. A photo often shows a strip of the next side past an edge; if it does, use it to check which way up the photo is, and turn your reading to match.
 
 After each photo, check its center is the one asked for. If it isn't, say which side they sent and ask for the right one, repeating that step's instruction; don't move on. Then give the next step.
 
@@ -81,7 +83,7 @@ Call `solve_3x3` with the six sides. What comes back:
   - **Open in 3D** (`solveLink`): steps through the solution on a 3D model of their exact puzzle.
   - **Learn to solve it** (`guidedSolveLink`): a beginner's method guided solve of their own scramble, one explained step at a time, so they learn how to solve it rather than only copying moves.
 - **Already solved**: tell them; no moves needed.
-- **Invalid or incomplete**: say what the tool found (for example a twisted corner or a color on 10 stickers), list the stickers it names, and ask them to recheck just those against the puzzle; from photos, also ask whether those sides' photos had the step's center at the top (which center was at the top of the photo), and rotate your reading to match. Then call again with the corrections. If photos keep being misread, offer the scanner link (`scanLink`), which opens the app's camera scanner for a 3×3 (they'll be asked to allow the camera).
+- **Invalid or incomplete**: say what the tool found (for example a twisted corner or a color on 10 stickers), list the stickers it names, and ask them to recheck just those against the puzzle; from photos, also ask whether those sides' photos had the step's center at the top (which center was at the top of the photo), and rotate your reading to match. Then call again with the corrections. If they can't tell which way up a photo was, don't make them guess: call the tool again with each of those sides turned a quarter, a half and three quarters, one side at a time, and keep the reading it solves; say which side you turned. Show the corrected grids before giving the solution. If photos keep being misread, offer the scanner link (`scanLink`), which opens the app's camera scanner for a 3×3 (they'll be asked to allow the camera).
 - **An error about the input** (a face with 8 letters, an unknown letter): fix your own call; ask them only if you can't tell what they meant.
 
 ## 6. If they get lost
