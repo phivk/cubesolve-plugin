@@ -1,6 +1,6 @@
 # Cubesolve
 
-A Claude plugin that solves your real, scrambled 3×3 puzzle from a chat. Tell Claude the colors on each of the six faces, or send a photo of each, check what it read, and get moves that really solve the puzzle in your hands. You also get two links into the [cubesolve.xyz](https://www.cubesolve.xyz) app: one that steps through the solution on a 3D model of your exact puzzle, and one that teaches you the beginner's method on your own scramble, one explained step at a time.
+A Claude plugin that solves your real, scrambled 3×3 puzzle from a chat. Tell Claude the colors on each of the six faces, or send a photo of each, check what it read, and get moves that really solve the puzzle in your hands. You also get two links into the [cubesolve.xyz](https://www.cubesolve.xyz) app: one that opens your exact puzzle in 3D and steps through a solution there, and one that teaches you the beginner's method on your own scramble, one explained step at a time.
 
 ## What's in it
 
