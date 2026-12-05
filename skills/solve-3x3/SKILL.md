@@ -21,7 +21,7 @@ Tell them, with the grip: between photos they turn the whole puzzle, never one o
 
 ## 2. Guide them one side at a time
 
-Like the app's camera scanner, give **one step per message**: say how to hold the puzzle, ask for that side, and wait for it before giving the next step. With the puzzle in one hand and the phone in the other: "facing you" means facing them and the camera.
+Like the app's camera scanner, give **one step per message**: say how to hold the puzzle, ask for that side, and wait for it before giving the next step. With the puzzle in one hand and the phone in the other: "facing you" means facing them and the camera. Tell them once to hold it by its edges so their fingers don't cover the side being photographed.
 
 Start by getting the grip:
 
@@ -33,8 +33,10 @@ Then the six sides, in this order. Each step says which center faces them and wh
 2. **Red**: turn the side on their right to face them. Red faces them, white at the top.
 3. **Blue**: again, the side on their right. Blue faces them, white at the top.
 4. **Orange**: once more, the side on their right. Orange faces them, white at the top.
-5. **White**: turn back to green facing them, then tip the puzzle toward them so white faces them. The blue side is now on top of the puzzle: hold the phone so the edge next to blue is at the top of the photo.
-6. **Yellow**: keep tipping the same way, two more quarter turns (blue faces them after the first), until yellow faces them. The green side is now on top: the edge next to green at the top of the photo.
+5. **White**: turn back to green facing them, then tip the top of the puzzle toward them, so white rolls down to face them. Blue is now on top: the row of stickers touching blue goes at the top of the photo.
+6. **Yellow**: keep tipping the same way, two more quarter turns (blue faces them after the first), until yellow faces them. Green is now on top: the row touching green goes at the top of the photo.
+
+For both, say it's fine if the photo looks sideways to them: what matters is which row is at the top.
 
 Steps 5 and 6 are where photos come out turned. A photo often shows a strip of the next side past an edge; if it does, use it to check which way up the photo is, and turn your reading to match.
 
@@ -74,10 +76,17 @@ From photos, show the grids the same way but don't ask whether each side is the 
 
 Call `solve_3x3` with the six sides. What comes back:
 
-- **A solution**: give the moves, grouped in fours or fives so they're easy to follow, and remind them to hold the puzzle as they started, white center up and green center facing them, and keep it so throughout. For a beginner, explain the notation once, by side:
-  - A letter turns one side a quarter turn **clockwise as seen looking straight at that side**: `U` the white side (up), `F` green (facing you), `R` red (on your right), `L` orange (on your left), `B` blue (at the back), `D` yellow (underneath).
-  - A prime, `R'`, turns it a quarter **counterclockwise**; a `2`, `R2`, a half turn (either way).
-  - `B` and `D` are the tricky ones: clockwise as if they were looking straight at the blue or yellow side.
+- **A solution**: give the moves, grouped in fives so they're easy to follow, and remind them to hold the puzzle as they started, white center up and green center facing them, and keep it so throughout. For a beginner, explain the notation once, by side:
+  - A letter turns one side a quarter turn, **clockwise as if looking straight at that side**. Since they can't see three of the sides, say each one by what they see from the front (green facing them):
+    - `U`, the white layer on top: its front row moves to their **left**.
+    - `D`, the yellow layer underneath: its front row moves to their **right**.
+    - `R`, the red layer on their right: its front column moves **up**.
+    - `L`, the orange layer on their left: its front column moves **down**.
+    - `F`, the green side facing them: turns clockwise, as they see it.
+    - `B`, the blue layer at the back: its top row moves to their **left**.
+  - A prime, `R'`, turns the same layer the other way; a `2`, `R2`, a half turn (either way).
+
+  With the links, say which to start with: Learn if they want to understand the puzzle, Open in 3D if they just want it solved.
 
   Then offer both links:
   - **Open in 3D** (`solveLink`): steps through the solution on a 3D model of their exact puzzle.
