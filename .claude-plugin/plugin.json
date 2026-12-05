@@ -6,8 +6,8 @@
   "author": { "name": "Philo van Kemenade", "url": "https://www.cubesolve.xyz" },
   "icon": "./logo.png",
   "homepage": "https://www.cubesolve.xyz",
-  "repository": "https://github.com/phivk/cubesolve",
+  "repository": "https://github.com/phivk/cubesolve-plugin",
   "license": "MIT",
-  "privacyPolicyUrl": "https://github.com/phivk/cubesolve#privacy-what-is-sent-and-kept",
+  "privacyPolicyUrl": "https://github.com/phivk/cubesolve-plugin#privacy-what-is-sent-and-kept",
   "keywords": ["3x3", "puzzle", "solver", "cube", "learning"]
 }
