@@ -44,7 +44,9 @@ W W G    G G Y    R R R
 W W G    G G Y    R R R
 ```
 
-(and Back, Left, Bottom the same way), then ask them to check each face against their puzzle and correct anything wrong. Count the colors: if one isn't on exactly 9 stickers, point that out. Only call `solve_3x3` once they confirm.
+(and Back, Left, Bottom the same way), then ask them to check each face against their puzzle and correct anything wrong. Count the colors: if one isn't on exactly 9 stickers, point that out. For typed colors, only call `solve_3x3` once they confirm.
+
+From photos, show the grids the same way but don't ask whether each face is the right way up: a photo can't tell you that, and asking makes them check every face. Say they can correct anything that looks wrong, then call `solve_3x3` straight away. A face read the wrong way up almost always makes a state that can't be reached, which the tool rejects; only then ask about orientation, and only for the faces whose stickers it names (see "Invalid or incomplete" below). A sticker you marked `?` still needs their answer before you call.
 
 ## 4. Solving
 
@@ -59,7 +61,7 @@ Call `solve_3x3` with the six faces. What comes back:
   - **Open in 3D** (`solveLink`): steps through the solution on a 3D model of their exact puzzle.
   - **Learn to solve it** (`guidedSolveLink`): a beginner's method guided solve of their own scramble, one explained step at a time, so they learn how to solve it rather than only copying moves.
 - **Already solved**: tell them; no moves needed.
-- **Invalid or incomplete**: say what the tool found (for example a twisted corner or a color on 10 stickers), list the stickers it names, and ask them to recheck just those against the puzzle. Then call again with the corrections. If photos keep being misread, offer the scanner link (`scanLink`), which opens the app's camera scanner for a 3×3 (they'll be asked to allow the camera).
+- **Invalid or incomplete**: say what the tool found (for example a twisted corner or a color on 10 stickers), list the stickers it names, and ask them to recheck just those against the puzzle; from photos, also ask whether those faces' photos were taken the right way up (which edge of the face was at the top of the photo), and rotate your reading to match. Then call again with the corrections. If photos keep being misread, offer the scanner link (`scanLink`), which opens the app's camera scanner for a 3×3 (they'll be asked to allow the camera).
 - **An error about the input** (a face with 8 letters, an unknown letter): fix your own call; ask them only if you can't tell what they meant.
 
 ## 5. If they get lost
