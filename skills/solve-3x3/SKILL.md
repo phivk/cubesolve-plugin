@@ -13,14 +13,16 @@ Chat solving covers only the 3×3. For a 2×2, 4×4, 5×5, 3×2×2, Mirror Cube,
 
 Ask them to hold the puzzle in one grip and keep it while giving every face: **white center on top, green center facing them**. (Any grip works if it never changes, but this one matches the app's views and its scanner.) The six centers never move relative to each other, so this grip is always possible.
 
-Then the faces, in this order. Each is read **row by row from its top-left sticker**, looking straight at it:
+Then the faces, in this order. Each is read **row by row from its top-left sticker**, looking straight at it. Name every face by both its place and its center color, and say which face is at the top of their view, as in this list:
 
-1. **Top**: look down at it with the front (green) face toward them, at the bottom of their view.
-2. **Front**: straight at it, top face up.
-3. **Right**: turn the whole puzzle a quarter to the left so the right face points at them, top still up.
-4. **Back**: another quarter, top still up.
-5. **Left**: another quarter, top still up. Then a last quarter turns the front back to them.
-6. **Bottom**: from the starting grip, tip the puzzle away from them (the top goes back) so the bottom points at them, with the front face now at the top of their view.
+1. **Top (white center)**: look down at it, green toward them. Green is at the bottom of their view.
+2. **Front (green center)**: straight at it. White is at the top of their view.
+3. **Right (red center)**: turn the whole puzzle a quarter to the left so red faces them. White is at the top of their view.
+4. **Back (blue center)**: another quarter to the left, so blue faces them. White is at the top of their view.
+5. **Left (orange center)**: another quarter to the left, so orange faces them. White is at the top of their view. A last quarter brings green back to the front.
+6. **Bottom (yellow center)**: from the starting grip, tip the puzzle away from them (white goes back) so yellow faces them. Green is at the top of their view.
+
+These are the standard colors. If their centers differ (red where orange should be, say), name each face by the center it really has.
 
 Turning the whole puzzle to look at a face is fine, but no layer may turn while they read it.
 
@@ -29,7 +31,7 @@ Turning the whole puzzle to look at a face is fine, but no layer may turn while 
 Use the letters **W** white, **Y** yellow, **G** green, **B** blue, **R** red, **O** orange, and **?** for a sticker they can't make out.
 
 - **Typed**: let them give each face any way that's clear ("white white green / white white green / …", "WWG WWG WWG", a list of 9 colors) and turn it into 9 letters.
-- **Photos**: ask for one photo per face, in the order above, taken straight on with good light and the whole face in the frame. Read each as a 3×3 grid. Orange and red, and white and yellow, are easy to confuse in photos: use the center stickers of the faces as references for each color. If a photo is unclear, ask for that face again rather than guessing; mark any sticker you can't read as `?`.
+- **Photos**: ask for one photo per face, in the order above, taken straight on with good light and the whole face in the frame, held as the list says, so the color it puts at the top of their view (white, or green for top and bottom) is at the top of the photo. Read each as a 3×3 grid. Orange and red, and white and yellow, are easy to confuse in photos: use the center stickers of the faces as references for each color. If a photo is unclear, ask for that face again rather than guessing; mark any sticker you can't read as `?`.
 
 Each face's middle sticker is its center: the top's should be white and the front's green if they held it as asked. Each color appears exactly 9 times in all.
 
