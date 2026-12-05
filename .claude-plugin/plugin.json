@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Solve your real, scrambled 3×3 puzzle from a chat: type or photograph its six faces, check what Claude read, and get moves that really solve it, with links to step through them in 3D or learn the beginner's method on your own scramble.",
   "author": { "name": "Philo van Kemenade", "url": "https://www.cubesolve.xyz" },
+  "icon": "./logo.png",
   "homepage": "https://www.cubesolve.xyz",
   "repository": "https://github.com/phivk/cubesolve",
   "license": "MIT",
